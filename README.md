@@ -46,4 +46,4 @@ Aplicação web para gerenciar uma lista pessoal de filmes e séries, permitindo
    Acesse `http://localhost:3000` no navegador.
 
 ## Link do Deploy
-- [Inserir link da Vercel, se houver]
+- https://cine-lista-liz-e-lais.vercel.app/
